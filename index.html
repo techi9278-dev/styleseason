@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>StyleSeason · Seasonal fashion inspiration</title>
+<meta name="description" content="Curated seasonal fashion inspiration, outfit combinations, colour palettes and styling advice.">
+<meta name="theme-color" content="#f5f0ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16100d" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="StyleSeason">
+<meta property="og:description" content="Curated seasonal fashion inspiration, outfit combinations, colour palettes and styling advice.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/theme.js"></script>
+<script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+
+<header><div class="wrap bar">
+  <div class="logo"><i aria-hidden="true"></i>StyleSeason</div>
+  <nav id="nav" aria-label="Sections">
+    <button type="button" data-v="discover">Discover</button>
+    <button type="button" data-v="studio">Color Studio</button>
+    <button type="button" data-v="builder">Outfit Builder</button>
+    <button type="button" data-v="stylist" class="ai">✦ AI Stylist</button>
+    <button type="button" data-v="saved">Saved<span class="count" id="savedCount">0</span><span class="sr-only"> items</span></button>
+  </nav>
+  <button type="button" class="themebtn" id="themeBtn" aria-label="Switch light or dark theme">Theme</button>
+</div></header>
+
+<main class="wrap" id="app" tabindex="-1">
+  <noscript><div class="empty">StyleSeason needs JavaScript to show its looks. Please enable JavaScript and reload.</div></noscript>
+</main>
+<footer class="wrap">StyleSeason · Curated seasonal fashion inspiration, outfit combinations and styling advice</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
